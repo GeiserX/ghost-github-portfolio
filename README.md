@@ -48,7 +48,7 @@ The roadmap is in [docs/ROADMAP.md](https://github.com/GeiserX/ghost-github-port
 
 ## Support this project
 
-**Disclosure.** The referrals hub and [CashPilot](https://github.com/GeiserX/CashPilot) carry affiliate and referral links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+**Disclosure.** The referrals hub and [CashPilot](https://github.com/GeiserX/CashPilot) carry affiliate and referral links: if you sign up through them, the maintainer may earn a commission or a referral reward, at no extra cost to you.
 
 - Hosting discounts and the other offers are on the [referrals hub](https://geiserx.github.io/referrals/).
 - [CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
